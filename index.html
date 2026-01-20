@@ -177,53 +177,113 @@
         </div>
     </header>
 
-    <!-- Locations Strip -->
-    <section class="relative z-20 -mt-10 mb-10">
-        <div class="container mx-auto px-4">
-            <div
-                class="bg-white rounded-xl shadow-xl py-6 px-8 flex flex-wrap justify-center md:justify-between items-center gap-6 border border-gray-100">
-                <div class="flex items-center gap-2 text-gray-700 font-medium">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
-                        </path>
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                    <span>Crawley</span>
+    <!-- Locations Marquee -->
+    <section class="bg-gray-100 py-10 overflow-hidden border-b border-gray-200">
+        <div class="relative flex overflow-x-hidden group">
+            <div class="animate-marquee whitespace-nowrap flex items-center gap-48 px-12">
+                <!-- Crawley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Crawley.png" alt="Crawley" class="h-12 w-auto object-contain">
                 </div>
-                <div class="hidden md:block w-px h-6 bg-gray-200"></div>
-                <div class="flex items-center gap-2 text-gray-700 font-medium">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
-                        </path>
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                    <span>Horley</span>
+                <!-- Horley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horley.png" alt="Horley" class="h-12 w-auto object-contain">
                 </div>
-                <div class="hidden md:block w-px h-6 bg-gray-200"></div>
-                <div class="flex items-center gap-2 text-gray-700 font-medium">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
-                        </path>
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                    <span>Horsham</span>
+                <!-- Horsham -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horsham.png" alt="Horsham" class="h-12 w-auto object-contain">
                 </div>
-                <div class="hidden md:block w-px h-6 bg-gray-200"></div>
-                <div class="flex items-center gap-2 text-gray-700 font-medium">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
-                        </path>
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                    <span>Redhill</span>
+                <!-- Redhill -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Redhill.png" alt="Redhill" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Gatwick -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Airports.png" alt="Gatwick" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Crawley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Crawley.png" alt="Crawley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horley.png" alt="Horley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horsham -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horsham.png" alt="Horsham" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Redhill -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Redhill.png" alt="Redhill" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Gatwick -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Airports.png" alt="Gatwick" class="h-12 w-auto object-contain">
+                </div>
+            </div>
+
+            <!-- Duplicate for seamless scroll -->
+            <div class="absolute top-0 animate-marquee2 whitespace-nowrap flex items-center gap-48 px-12">
+                <!-- Crawley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Crawley.png" alt="Crawley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horley.png" alt="Horley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horsham -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horsham.png" alt="Horsham" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Redhill -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Redhill.png" alt="Redhill" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Gatwick -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Airports.png" alt="Gatwick" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Crawley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Crawley.png" alt="Crawley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horley -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horley.png" alt="Horley" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Horsham -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Horsham.png" alt="Horsham" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Redhill -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Redhill.png" alt="Redhill" class="h-12 w-auto object-contain">
+                </div>
+                <!-- Gatwick -->
+                <div
+                    class="flex items-center gap-4 filter grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100 cursor-pointer">
+                    <img src="images/Airports/Airports.png" alt="Gatwick" class="h-12 w-auto object-contain">
                 </div>
             </div>
         </div>
